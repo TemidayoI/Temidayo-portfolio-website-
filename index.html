@@ -1,0 +1,2220 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- =====================================================================
+         SEO & METADATA (Easy to customize for search engines & social sharing)
+         ===================================================================== -->
+    <title>Nexus Studio | Outbound for MSSPs & B2B Service Firms | Web Developer</title>
+    <meta name="description" content="Temidayo Taoreed helps MSSP owners, MSPs, cybersecurity startups, and B2B service firms build predictable outbound pipelines through LinkedIn automation, cold email, CRM management, graphic design, and modern website development.">
+    <meta name="keywords" content="Temidayo Taoreed, MSSP Lead Generation, B2B Outbound Marketing, LinkedIn Automation, Cold Email Marketing, CRM Management, B2B Website Development, Cybersecurity Marketing">
+    <meta name="author" content="Temidayo Taoreed">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Social Media Metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nexus Studio | Outbound for MSSPs & B2B Service Firms">
+    <meta property="og:description" content="LinkedIn Automation + Cold Email + CRM Management | Graphic Design | Website Development for MSSPs and B2B Service Firms.">
+    <meta property="og:image" content="https://placehold.co/1200x630/0B132B/10B981?text=Nexus+Studio+%7C+B2B+Outbound+%26+Web+Dev">
+    <meta property="og:url" content="https://your-domain.com">
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nexus Studio| Outbound & Web Development for B2B Firms">
+    <meta name="twitter:description" content="Helping MSSP owners and B2B service companies connect with decision-makers and strengthen their online presence.">
+
+    <!-- Inline SVG Favicon (Emerald monogram 'TT' on Dark Navy) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B132B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='28' fill='%2310B981'%3ETT%3C/text%3E%3C/svg%3E">
+
+    <!-- Google Fonts: Plus Jakarta Sans (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- =====================================================================
+         CUSTOM CSS VARIABLES & STYLES (Organized like an external style.css)
+         ===================================================================== -->
+    <style>
+        :root {
+            /* Brand Color Palette */
+            --navy-950: #070d1f;
+            --navy-900: #0B132B;
+            --navy-800: #111D3B;
+            --navy-700: #1C2B52;
+            --emerald-500: #10B981;
+            --emerald-600: #059669;
+            --emerald-400: #34D399;
+            --emerald-soft: rgba(16, 185, 129, 0.12);
+            
+            /* Neutrals */
+            --bg-light: #F8FAFC;
+            --surface-white: #FFFFFF;
+            --text-dark: #0F172A;
+            --text-muted-custom: #475569;
+            --text-light-muted: #94A3B8;
+            --border-subtle: #E2E8F0;
+            
+            /* Typography */
+            --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            
+            /* Shadows & Transitions */
+            --shadow-sm: 0 4px 12px rgba(11, 19, 43, 0.04);
+            --shadow-md: 0 12px 28px rgba(11, 19, 43, 0.08);
+            --shadow-lg: 0 20px 40px rgba(11, 19, 43, 0.14);
+            --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        /* Base Styles */
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 84px;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            background-color: var(--surface-white);
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6, .navbar-brand {
+            font-family: var(--font-heading);
+            letter-spacing: -0.02em;
+        }
+
+        /* Section Spacing & Headers */
+        .section-padding {
+            padding: 96px 0;
+        }
+
+        @media (max-width: 767.98px) {
+            .section-padding {
+                padding: 68px 0;
+            }
+        }
+
+        .bg-navy-dark {
+            background-color: var(--navy-900);
+            color: #FFFFFF;
+        }
+
+        .bg-navy-surface {
+            background-color: var(--navy-800);
+        }
+
+        .bg-soft-slate {
+            background-color: var(--bg-light);
+        }
+
+        .text-emerald {
+            color: var(--emerald-500) !important;
+        }
+
+        .section-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.8125rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--emerald-600);
+            background-color: var(--emerald-soft);
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 14px;
+        }
+
+        .bg-navy-dark .section-eyebrow {
+            color: var(--emerald-400);
+            background-color: rgba(16, 185, 129, 0.14);
+            border: 1px solid rgba(16, 185, 129, 0.25);
+        }
+
+        .section-title {
+            font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .section-subtitle {
+            font-size: 1.0625rem;
+            color: var(--text-muted-custom);
+            max-width: 680px;
+        }
+
+        .bg-navy-dark .section-subtitle {
+            color: var(--text-light-muted);
+        }
+
+        /* Buttons */
+        .btn-emerald {
+            background-color: var(--emerald-500);
+            border-color: var(--emerald-500);
+            color: #062118;
+            font-weight: 700;
+            padding: 12px 26px;
+            border-radius: 10px;
+            transition: var(--transition-smooth);
+        }
+
+        .btn-emerald:hover, .btn-emerald:focus {
+            background-color: var(--emerald-400);
+            border-color: var(--emerald-400);
+            color: #051b14;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(16, 185, 129, 0.32);
+        }
+
+        .btn-outline-light-custom {
+            border: 1.5px solid rgba(255, 255, 255, 0.25);
+            color: #FFFFFF;
+            font-weight: 600;
+            padding: 12px 26px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.03);
+            transition: var(--transition-smooth);
+        }
+
+        .btn-outline-light-custom:hover {
+            border-color: var(--emerald-400);
+            background: rgba(16, 185, 129, 0.12);
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-navy {
+            border: 1.5px solid var(--border-subtle);
+            color: var(--navy-900);
+            font-weight: 600;
+            padding: 10px 20px;
+            border-radius: 10px;
+            background: transparent;
+            transition: var(--transition-smooth);
+        }
+
+        .btn-outline-navy:hover {
+            border-color: var(--emerald-500);
+            background-color: var(--emerald-500);
+            color: #062118;
+        }
+
+        /* =====================================================================
+           NAVIGATION BAR
+           ===================================================================== */
+        .navbar-custom {
+            background-color: rgba(11, 19, 43, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            padding: 14px 0;
+            transition: var(--transition-smooth);
+        }
+
+        .navbar-custom.scrolled {
+            padding: 10px 0;
+            background-color: rgba(7, 13, 31, 0.97);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        /*.brand-mark {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--emerald-500), var(--emerald-600));
+            color: var(--navy-950);
+            font-weight: 800;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+        }*/
+
+           .navbar-logo {
+            width: 38px;
+            height: 38px;
+            object-fit: contain;
+            border-radius: 10px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 30px;
+        }
+
+        .navbar-custom .nav-link {
+            color: #CBD5E1;
+            font-weight: 500;
+            font-size: 0.9375rem;
+            padding: 8px 14px !important;
+            border-radius: 8px;
+            transition: var(--transition-smooth);
+        }
+
+        .navbar-custom .nav-link:hover,
+        .navbar-custom .nav-link.active {
+            color: var(--emerald-400);
+            background-color: rgba(16, 185, 129, 0.08);
+        }
+
+        .navbar-toggler {
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            padding: 6px 10px;
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25);
+        }
+
+        /* =====================================================================
+           HERO SECTION
+           ===================================================================== */
+        .hero-section {
+            position: relative;
+            background: radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.14) 0%, transparent 45%),
+                        radial-gradient(circle at 10% 80%, rgba(28, 43, 82, 0.65) 0%, transparent 50%),
+                        var(--navy-900);
+            color: #FFFFFF;
+            padding: 132px 0 88px;
+            overflow: hidden;
+        }
+
+        .hero-grid-pattern {
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 48px 48px;
+            pointer-events: none;
+        }
+
+        .availability-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: rgba(17, 29, 59, 0.85);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            padding: 7px 16px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #E2E8F0;
+            margin-bottom: 22px;
+        }
+
+        .pulse-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background-color: var(--emerald-400);
+            box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7);
+            animation: pulse-green 2s infinite;
+        }
+
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(52, 211, 153, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
+        }
+
+        .hero-name {
+            font-size: clamp(2.4rem, 5vw, 3.75rem);
+            font-weight: 800;
+            line-height: 1.12;
+            margin-bottom: 16px;
+        }
+
+        .hero-headline {
+            font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+            font-weight: 600;
+            color: var(--emerald-400);
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .hero-description {
+            font-size: 1.05rem;
+            color: #CBD5E1;
+            max-width: 600px;
+            margin-bottom: 32px;
+        }
+
+        /* Hero Profile Card */
+        .profile-frame-wrapper {
+            position: relative;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .profile-frame {
+            position: relative;
+            border-radius: 24px;
+            padding: 12px;
+            background: linear-gradient(145deg, rgba(16, 185, 129, 0.35), rgba(255, 255, 255, 0.06));
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.55);
+        }
+
+        .profile-img {
+            width: 100%;
+            aspect-ratio: 4 / 4.4;
+            object-fit: cover;
+            border-radius: 16px;
+            display: block;
+            background-color: var(--navy-800);
+        }
+
+        .profile-floating-card {
+            position: absolute;
+            bottom: -18px;
+            left: -16px;
+            right: 16px;
+            background: rgba(17, 29, 59, 0.95);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 14px;
+            padding: 14px 18px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+        }
+
+        @media (max-width: 575.98px) {
+            .profile-floating-card {
+                left: 10px;
+                right: 10px;
+                bottom: -14px;
+            }
+        }
+
+        /* Target Audience Strip */
+        .audience-strip {
+            margin-top: 64px;
+            padding-top: 28px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .audience-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            color: #E2E8F0;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        /* =====================================================================
+           ABOUT SECTION
+           ===================================================================== */
+        .pillar-box {
+            background: var(--bg-light);
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 20px;
+            height: 100%;
+            transition: var(--transition-smooth);
+        }
+
+        .pillar-box:hover {
+            border-color: var(--emerald-500);
+            background: #FFFFFF;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .pillar-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background: var(--emerald-soft);
+            color: var(--emerald-600);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+        }
+
+        /* =====================================================================
+           SERVICES CARDS
+           ===================================================================== */
+        .service-card {
+            background: var(--surface-white);
+            border: 1px solid var(--border-subtle);
+            border-radius: 18px;
+            padding: 32px 28px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(16, 185, 129, 0.45);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .service-icon-wrap {
+            width: 54px;
+            height: 54px;
+            border-radius: 14px;
+            background: var(--navy-900);
+            color: var(--emerald-400);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.45rem;
+            margin-bottom: 22px;
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover .service-icon-wrap {
+            background: var(--emerald-500);
+            color: var(--navy-950);
+        }
+
+        .service-benefits {
+            list-style: none;
+            padding: 0;
+            margin: 18px 0 26px;
+            flex-grow: 1;
+        }
+
+        .service-benefits li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.925rem;
+            color: var(--text-muted-custom);
+            margin-bottom: 10px;
+        }
+
+        .service-benefits li i {
+            color: var(--emerald-600);
+            font-size: 1rem;
+            margin-top: 2px;
+            flex-shrink: 0;
+        }
+
+        /* =====================================================================
+           SKILLS SECTION (Editable Competency Indicators — No Fake Percentages)
+           ===================================================================== */
+        .skill-card {
+            background: var(--navy-800);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+            padding: 20px 22px;
+            height: 100%;
+            transition: var(--transition-smooth);
+        }
+
+        .skill-card:hover {
+            border-color: rgba(16, 185, 129, 0.45);
+            transform: translateY(-3px);
+            background: rgba(28, 43, 82, 0.75);
+        }
+
+        .skill-tag-pill {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 4px 10px;
+            border-radius: 6px;
+            background: rgba(16, 185, 129, 0.15);
+            color: var(--emerald-400);
+        }
+
+        .skill-segment-bar {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 6px;
+            margin-top: 14px;
+        }
+
+        .skill-segment {
+            height: 6px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .skill-segment.active {
+            background: var(--emerald-500);
+        }
+
+        /* =====================================================================
+           PORTFOLIO / PROJECTS SECTION
+           ===================================================================== */
+        .filter-btn {
+            border: 1px solid var(--border-subtle);
+            background: #FFFFFF;
+            color: var(--text-muted-custom);
+            font-weight: 600;
+            font-size: 0.875rem;
+            padding: 9px 18px;
+            border-radius: 999px;
+            transition: var(--transition-smooth);
+        }
+
+        .filter-btn:hover {
+            border-color: var(--navy-900);
+            color: var(--navy-900);
+        }
+
+        .filter-btn.active {
+            background: var(--navy-900);
+            border-color: var(--navy-900);
+            color: #FFFFFF;
+        }
+
+        .project-card {
+            background: #FFFFFF;
+            border: 1px solid var(--border-subtle);
+            border-radius: 18px;
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition-smooth);
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+            border-color: rgba(16, 185, 129, 0.4);
+        }
+
+        .project-thumb-wrap {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 16 / 10;
+            background-color: var(--navy-900);
+        }
+
+        .project-thumb-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .project-card:hover .project-thumb-wrap img {
+            transform: scale(1.04);
+        }
+
+        .project-type-badge {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 5px 12px;
+            border-radius: 999px;
+            background: rgba(11, 19, 43, 0.88);
+            color: var(--emerald-400);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(16, 185, 129, 0.35);
+        }
+
+        .project-body {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .tech-chip {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--navy-800);
+            background: var(--bg-light);
+            border: 1px solid var(--border-subtle);
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+
+        /* =====================================================================
+           WHY WORK WITH ME & WORK PROCESS
+           ===================================================================== */
+        .value-card {
+            background: #FFFFFF;
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 26px 24px;
+            height: 100%;
+            transition: var(--transition-smooth);
+        }
+
+        .value-card:hover {
+            border-color: var(--emerald-500);
+            box-shadow: var(--shadow-md);
+        }
+
+        .process-step-card {
+            position: relative;
+            background: var(--navy-800);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 16px;
+            padding: 28px 22px;
+            height: 100%;
+            transition: var(--transition-smooth);
+        }
+
+        .process-step-card:hover {
+            border-color: var(--emerald-400);
+            transform: translateY(-4px);
+        }
+
+        .step-number {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: var(--emerald-500);
+            color: var(--navy-950);
+            font-weight: 800;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 18px;
+        }
+
+        /* =====================================================================
+           TESTIMONIALS (Authentic Editable Placeholders)
+           ===================================================================== */
+        .testimonial-placeholder-card {
+            background: #FFFFFF;
+            border: 1.5px dashed #CBD5E1;
+            border-radius: 18px;
+            padding: 32px 28px;
+            height: 100%;
+            transition: var(--transition-smooth);
+        }
+
+        .testimonial-placeholder-card:hover {
+            border-color: var(--emerald-500);
+            background: var(--bg-light);
+        }
+
+        /* =====================================================================
+           CONTACT SECTION
+           ===================================================================== */
+        .contact-channel-card {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background: #FFFFFF;
+            border: 1px solid var(--border-subtle);
+            border-radius: 14px;
+            padding: 18px 20px;
+            text-decoration: none;
+            color: var(--text-dark);
+            transition: var(--transition-smooth);
+        }
+
+        .contact-channel-card:hover {
+            border-color: var(--emerald-500);
+            transform: translateX(4px);
+            box-shadow: var(--shadow-sm);
+            color: var(--text-dark);
+        }
+
+        .channel-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: var(--navy-900);
+            color: var(--emerald-400);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .contact-form-box {
+            background: #FFFFFF;
+            border: 1px solid var(--border-subtle);
+            border-radius: 20px;
+            padding: 36px;
+            box-shadow: var(--shadow-md);
+        }
+
+        @media (max-width: 575.98px) {
+            .contact-form-box {
+                padding: 24px 20px;
+            }
+        }
+
+        .form-control, .form-select {
+            padding: 12px 15px;
+            border-radius: 10px;
+            border: 1.5px solid var(--border-subtle);
+            font-size: 0.95rem;
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: var(--emerald-500);
+            box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.14);
+        }
+
+        /* =====================================================================
+           SCROLL REVEAL ANIMATION
+           ===================================================================== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.65s ease, transform 0.65s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Footer */
+        .footer-section {
+            background-color: var(--navy-950);
+            color: #94A3B8;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .footer-link {
+            color: #94A3B8;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .footer-link:hover {
+            color: var(--emerald-400);
+        }
+
+        .social-circle {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.06);
+            color: #E2E8F0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+
+        .social-circle:hover {
+            background: var(--emerald-500);
+            color: var(--navy-950);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="100" tabindex="0">
+
+    <!-- =====================================================================
+         1. NAVIGATION BAR
+         ===================================================================== -->
+    <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold text-white" href="#home"> <!--class="brand-mark"-->
+                <img src="Nexus Logo.jpeg" alt="Nexus Logo" class="navbar-logo me-2">
+                <span>Nexus<span class="text-emerald">.</span></span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#process">Process</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+                    <a href="#contact" class="btn btn-emerald btn-sm px-4 py-2">
+                        Hire Me <i class="bi bi-arrow-up-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- =====================================================================
+         2. HOME / HERO SECTION
+         ===================================================================== -->
+    <header id="home" class="hero-section">
+        <div class="hero-grid-pattern"></div>
+        <div class="container position-relative">
+            <div class="row align-items-center g-5">
+                <!-- Left Column: Brand Positioning & CTAs -->
+                <div class="col-lg-7">
+                    <div class="availability-pill">
+                        <span class="pulse-dot"></span>
+                        <span>Available for B2B Outbound &amp; Web Development Projects</span>
+                    </div>
+
+                    <h1 class="hero-name">Nexus Studio</h1>
+                    
+                    <p class="hero-headline">
+                        Outbound for MSSP Owners and B2B Service Firms | LinkedIn Automation + Cold Email + CRM Management | Graphic Design | Website Development.
+                    </p>
+
+                    <p class="hero-description">
+                        I help Managed Security Service Providers (MSSPs), MSPs, cybersecurity startups, and B2B service firms connect with qualified decision-makers through structured outbound systems—backed by clean CRM organization, cohesive brand design, and high-converting websites.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#contact" class="btn btn-emerald">
+                            <i class="bi bi-send-fill me-2"></i>Hire Me
+                        </a>
+                        <a href="#portfolio" class="btn btn-outline-light-custom">
+                            <i class="bi bi-grid-1x2 me-2"></i>View My Projects
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Profile Image Placeholder -->
+                <div class="col-lg-5">
+                    <div class="profile-frame-wrapper">
+                        <div class="profile-frame">
+                            <!-- EDITABLE IMAGE: Replace src with your professional headshot (e.g., assets/images/temidayo-profile.jpg) -->
+                            <img src="Nexus Logo.jpeg" 
+                                 onerror="this.src='https://placehold.co/600x660/111D3B/FFFFFF?text=Nexora+Digital'"
+                                 alt="Nexus Studio- B2B Outbound Specialist & Website Developer" 
+                                 class="profile-img">
+                        </div>
+                        <div class="profile-floating-card">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <div>
+                                    <div class="text-white fw-bold small">B2B Growth &amp; Web Execution</div>
+                                    <div class="text-emerald small">Outbound Systems &bull; Branding &bull; Web</div>
+                                </div>
+                                <span class="badge bg-success bg-opacity-25 text-emerald border border-success border-opacity-25 px-3 py-2">
+                                    US &amp; UK Ready
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Target Audience Alignment Strip -->
+            <div class="audience-strip">
+                <p class="text-uppercase small fw-semibold text-light-muted mb-3" style="letter-spacing: 0.08em;">
+                    Built Specifically to Support:
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                    <span class="audience-badge"><i class="bi bi-shield-lock text-emerald"></i> Managed Security Service Providers (MSSPs)</span>
+                    <span class="audience-badge"><i class="bi bi-hdd-network text-emerald"></i> Managed Service Providers (MSPs)</span>
+                    <span class="audience-badge"><i class="bi bi-cpu text-emerald"></i> Cybersecurity Startups</span>
+                    <span class="audience-badge"><i class="bi bi-building text-emerald"></i> B2B Service Companies</span>
+                    <span class="audience-badge"><i class="bi bi-briefcase text-emerald"></i> Agencies &amp; Business Owners</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         3. ABOUT ME SECTION
+         ===================================================================== -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 reveal">
+                    <span class="section-eyebrow"><i class="bi bi-person-badge"></i> About Me</span>
+                    <h2 class="section-title">Bridging Structured Outbound Outreach with Modern Digital Presence</h2>
+                    <p class="text-muted-custom mb-3">
+                        I am <strong>Temidayo Taoreed</strong>, a digital marketing specialist, B2B lead generation practitioner, and website developer dedicated to helping technical and service-driven businesses grow with clarity and consistency.
+                    </p>
+                    <p class="text-muted-custom mb-3">
+                        My work sits at the intersection of <strong>cybersecurity &amp; B2B business development, outbound prospecting, and front-end web design</strong>. Many MSSP owners, MSPs, and B2B founders deliver exceptional technical services, yet struggle to maintain consistent outbound pipelines or present a polished digital storefront that earns immediate buyer trust.
+                    </p>
+                    <p class="text-muted-custom mb-4">
+                        My approach is practical and transparent: research the right decision-makers, craft relevant and respectful messaging across LinkedIn and email, keep every conversation organized inside a clean CRM, and ensure your brand visuals and website reinforce credibility when prospects look you up.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#services" class="btn btn-emerald">Explore My Services</a>
+                        <a href="#process" class="btn btn-outline-navy">See How I Work</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 reveal">
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="pillar-box">
+                                <div class="pillar-icon"><i class="bi bi-bullseye"></i></div>
+                                <h3 class="h5 fw-bold mb-2">Targeted B2B Prospecting</h3>
+                                <p class="small text-muted-custom mb-0">
+                                    Identifying relevant ICP accounts across cybersecurity, IT, and B2B service sectors so outreach reaches real decision-makers.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="pillar-box">
+                                <div class="pillar-icon"><i class="bi bi-diagram-3"></i></div>
+                                <h3 class="h5 fw-bold mb-2">Disciplined CRM Hygiene</h3>
+                                <p class="small text-muted-custom mb-0">
+                                    Tracking leads, replies, and follow-up schedules systematically so valuable conversations never slip through the cracks.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="pillar-box">
+                                <div class="pillar-icon"><i class="bi bi-palette"></i></div>
+                                <h3 class="h5 fw-bold mb-2">Cohesive Brand Visuals</h3>
+                                <p class="small text-muted-custom mb-0">
+                                    Designing clean, executive-grade graphic assets that communicate authority and align with international B2B standards.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="pillar-box">
+                                <div class="pillar-icon"><i class="bi bi-code-slash"></i></div>
+                                <h3 class="h5 fw-bold mb-2">Conversion-Focused Web</h3>
+                                <p class="small text-muted-custom mb-0">
+                                    Building fast, responsive websites that clearly explain your value proposition and turn visitor interest into inquiries.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. MY SERVICES SECTION
+         ===================================================================== -->
+    <section id="services" class="section-padding bg-soft-slate">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 reveal" style="max-width: 720px;">
+                <span class="section-eyebrow"><i class="bi bi-layers"></i> My Services</span>
+                <h2 class="section-title">End-to-End Outbound &amp; Digital Execution</h2>
+                <p class="section-subtitle mx-auto">
+                    Focused solutions designed to help MSSPs, cybersecurity startups, and B2B service companies generate conversations and strengthen their online authority.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Service 1: LinkedIn Outreach and Automation -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <div class="service-icon-wrap"><i class="bi bi-linkedin"></i></div>
+                        <h3 class="h4 fw-bold mb-2">LinkedIn Outreach &amp; Automation</h3>
+                        <p class="text-muted-custom small mb-0">
+                            Structured, human-centered LinkedIn prospecting workflows built to connect you with founders, CISOs, and B2B executives safely and consistently.
+                        </p>
+                        <ul class="service-benefits">
+                            <li><i class="bi bi-check-circle-fill"></i><span>Targeted Sales Navigator &amp; ICP prospect filtering</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span>Personalized connection &amp; multi-step follow-up sequences</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span>Profile positioning alignment to improve acceptance rates</span></li>
+                        </ul>
+                        <button type="button" class="btn btn-outline-navy w-100 service-inquire-btn" data-service="LinkedIn Outreach & Automation">
+                            Inquire About Service <i class="bi bi-arrow-right ms-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 2: B2B Lead Generation -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <div class="service-icon-wrap"><i class="bi bi-funnel"></i></div>
+                        <h3 class="h4 fw-bold mb-2">B2B Lead Generation</h3>
+                        <p class="text-muted-custom small mb-0">
+                            Accurate prospect research and verified contact list building tailored specifically to MSSPs, MSPs, and niche B2B service firms.
+                        </p>
+                        <ul class="service-benefits">
+                            <li><i class="bi bi-check-circle-fill"></i><span>Custom Ideal Customer Profile (ICP) account mapping</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span>Verified business email &amp; decision-maker data enrichment</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span>Clean, segmented CSV datasets ready for outreach tools</span></li>
+                        </ul>
+                        <button type="button" class="btn btn-outline-navy w-100 service-inquire-btn" data-service="B2B Lead Generation">
+                            Inquire About Service <i class="bi bi-arrow-right ms-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 3: Cold Email Marketing -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <div class="service-icon-wrap"><i class="bi bi-envelope-paper"></i></div>
+                        <h3 class="h4 fw-bold mb-2">Cold Email Marketing</h3>
+                        <p class="text-muted-custom small mb-0">
+                            Relevant, plain-text B2B cold email campaigns crafted to start genuine business conversations without spammy tactics.
+                        </p>
+                        <ul class="service-benefits">
+                            <li><i class="bi bi-check-circle-fill"></i><span>Deliverability-conscious campaign setup &amp; list hygiene</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span>Pain-point-driven B2B email copywriting &amp; A/B angles</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span>Consistent inbox monitoring &amp; campaign iteration</span></li>
+                        </ul>
+                        <button type="button" class="btn btn-outline-navy w-100 service-inquire-btn" data-service="Cold Email Marketing">
+                            Inquire About Service <i class="bi bi-arrow-right ms-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 4: CRM Management -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <div class="service-icon-wrap"><i class="bi bi-kanban"></i></div>
+                        <h3 class="h4 fw-bold mb-2">CRM Management &amp; Follow-Up</h3>
+                        <p class="text-muted-custom small mb-0">
+                            Organized pipeline tracking and disciplined follow-up management so every warm reply is nurtured toward a discovery call.
+                        </p>
+                        <ul class="service-benefits">
+                            <li><i class="bi bi-check-circle-fill"></i><span>Clean deal stage architecture &amp; contact tagging</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span>Timely follow-up reminders &amp; lead status updates</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span>Clear weekly pipeline visibility for business owners</span></li>
+                        </ul>
+                        <button type="button" class="btn btn-outline-navy w-100 service-inquire-btn" data-service="CRM Management & Follow-Up">
+                            Inquire About Service <i class="bi bi-arrow-right ms-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 5: Graphic Design -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <div class="service-icon-wrap"><i class="bi bi-vector-pen"></i></div>
+                        <h3 class="h4 fw-bold mb-2">Graphic Design &amp; Branding</h3>
+                        <p class="text-muted-custom small mb-0">
+                            Modern visual identity assets, LinkedIn banners, pitch graphics, and marketing collateral that elevate your brand perception.
+                        </p>
+                        <ul class="service-benefits">
+                            <li><i class="bi bi-check-circle-fill"></i><span>Executive LinkedIn profile banners &amp; social carousels</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span>Clean brand style guides, typography &amp; color systems</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span>High-clarity one-pagers &amp; digital marketing graphics</span></li>
+                        </ul>
+                        <button type="button" class="btn btn-outline-navy w-100 service-inquire-btn" data-service="Graphic Design & Branding">
+                            Inquire About Service <i class="bi bi-arrow-right ms-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 6: Website Development -->
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="service-card">
+                        <div class="service-icon-wrap"><i class="bi bi-window-sidebar"></i></div>
+                        <h3 class="h4 fw-bold mb-2">Website Design &amp; Development</h3>
+                        <p class="text-muted-custom small mb-0">
+                            Fast, responsive, SEO-ready websites engineered to build immediate credibility with international prospects and capture leads.
+                        </p>
+                        <ul class="service-benefits">
+                            <li><i class="bi bi-check-circle-fill"></i><span>Mobile-first responsive design with clean UI/UX</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span>Clear service positioning &amp; conversion-focused CTAs</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span>Semantic HTML5, CSS3, JavaScript &amp; Bootstrap 5 build</span></li>
+                        </ul>
+                        <button type="button" class="btn btn-outline-navy w-100 service-inquire-btn" data-service="Website Design & Development">
+                            Inquire About Service <i class="bi bi-arrow-right ms-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Complementary Capabilities Strip (Digital Marketing & Business Development) -->
+            <div class="mt-5 p-4 rounded-4 bg-white border d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 reveal">
+                <div>
+                    <span class="badge bg-dark text-emerald mb-1">Integrated Support</span>
+                    <h4 class="h6 fw-bold mb-1">Digital Marketing &amp; Business Development</h4>
+                    <p class="small text-muted-custom mb-0">
+                        Every engagement combines broader digital positioning and practical business development thinking to support long-term client acquisition.
+                    </p>
+                </div>
+                <a href="#contact" class="btn btn-emerald flex-shrink-0">Discuss Your Goals</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. MY SKILLS SECTION (Editable Focus Indicators — No Fake Percentages)
+         ===================================================================== -->
+    <section id="skills" class="section-padding bg-navy-dark">
+        <div class="container">
+            <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end mb-5 gap-3 reveal">
+                <div>
+                    <span class="section-eyebrow"><i class="bi bi-cpu"></i> Core Capabilities</span>
+                    <h2 class="section-title mb-2">Skills &amp; Practical Execution Stack</h2>
+                    <p class="section-subtitle mb-0">
+                        A multidisciplinary skill set uniting outbound growth operations, brand presentation, and modern front-end web development.
+                    </p>
+                </div>
+                <div class="small text-light-muted">
+                    <i class="bi bi-sliders text-emerald me-1"></i> Focus Indicators: <span class="text-white fw-semibold">Core Focus</span> &bull; <span class="text-white fw-semibold">Active Practice</span>
+                </div>
+            </div>
+
+            <!-- NOTE: Easy to edit skill labels, focus tags, or active segment bars (1 to 4 segments) without fake percentages -->
+            <div class="row g-3 g-md-4">
+                <!-- 1. Lead Generation -->
+                <div class="col-sm-6 col-lg-4 col-xl-3 reveal">
+                    <div class="skill-card">
+                        <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                            <h3 class="h6 fw-bold text-white mb-0">Lead Generation</h3>
+                            <span class="skill-tag-pill">Core Focus</span>
+                        </div>
+                        <p class="small text-light-muted mb-0">ICP research, list segmentation &amp; B2B prospect sourcing.</p>
+                        <div class="skill-segment-bar" aria-label="Core Focus Indicator">
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. LinkedIn Marketing -->
+                <div class="col-sm-6 col-lg-4 col-xl-3 reveal">
+                    <div class="skill-card">
+                        <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                            <h3 class="h6 fw-bold text-white mb-0">LinkedIn Marketing</h3>
+                            <span class="skill-tag-pill">Core Focus</span>
+                        </div>
+                        <p class="small text-light-muted mb-0">Automated outreach flows, profile optimization &amp; networking.</p>
+                        <div class="skill-segment-bar" aria-label="Core Focus Indicator">
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Cold Email Campaign Management -->
+                <div class="col-sm-6 col-lg-4 col-xl-3 reveal">
+                    <div class="skill-card">
+                        <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                            <h3 class="h6 fw-bold text-white mb-0">Cold Email Campaigns</h3>
+                            <span class="skill-tag-pill">Core Focus</span>
+                        </div>
+                        <p class="small text-light-muted mb-0">Sequence structuring, inbox management &amp; deliverability care.</p>
+                        <div class="skill-segment-bar" aria-label="Core Focus Indicator">
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. CRM Organization -->
+                <div class="col-sm-6 col-lg-4 col-xl-3 reveal">
+                    <div class="skill-card">
+                        <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                            <h3 class="h6 fw-bold text-white mb-0">CRM Organization</h3>
+                            <span class="skill-tag-pill">Core Focus</span>
+                        </div>
+                        <p class="small text-light-muted mb-0">Pipeline hygiene, lead tagging &amp; structured follow-up tracking.</p>
+                        <div class="skill-segment-bar" aria-label="Core Focus Indicator">
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Email Copywriting -->
+                <div class="col-sm-6 col-lg-4 col-xl-3 reveal">
+                    <div class="skill-card">
+                        <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                            <h3 class="h6 fw-bold text-white mb-0">Email Copywriting</h3>
+                            <span class="skill-tag-pill">Daily Practice</span>
+                        </div>
+                        <p class="small text-light-muted mb-0">Concise, value-led B2B messaging tailored to MSSP &amp; service buyers.</p>
+                        <div class="skill-segment-bar" aria-label="Daily Practice Indicator">
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Graphic Design -->
+                <div class="col-sm-6 col-lg-4 col-xl-3 reveal">
+                    <div class="skill-card">
+                        <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                            <h3 class="h6 fw-bold text-white mb-0">Graphic Design</h3>
+                            <span class="skill-tag-pill">Daily Practice</span>
+                        </div>
+                        <p class="small text-light-muted mb-0">Brand visuals, LinkedIn banners, pitch assets &amp; clean layouts.</p>
+                        <div class="skill-segment-bar" aria-label="Daily Practice Indicator">
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. Website Development -->
+                <div class="col-sm-6 col-lg-4 col-xl-3 reveal">
+                    <div class="skill-card">
+                        <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                            <h3 class="h6 fw-bold text-white mb-0">Website Development</h3>
+                            <span class="skill-tag-pill">Core Focus</span>
+                        </div>
+                        <p class="small text-light-muted mb-0">Responsive personal &amp; B2B company websites built for conversion.</p>
+                        <div class="skill-segment-bar" aria-label="Core Focus Indicator">
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. HTML, CSS, JavaScript -->
+                <div class="col-sm-6 col-lg-4 col-xl-3 reveal">
+                    <div class="skill-card">
+                        <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                            <h3 class="h6 fw-bold text-white mb-0">HTML, CSS, JavaScript</h3>
+                            <span class="skill-tag-pill">Tech Stack</span>
+                        </div>
+                        <p class="small text-light-muted mb-0">Semantic HTML5, modern CSS3, Bootstrap 5 &amp; interactive JS.</p>
+                        <div class="skill-segment-bar" aria-label="Tech Stack Indicator">
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9. Digital Marketing -->
+                <div class="col-sm-6 col-lg-6 col-xl-6 reveal">
+                    <div class="skill-card">
+                        <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                            <h3 class="h6 fw-bold text-white mb-0">Digital Marketing</h3>
+                            <span class="skill-tag-pill">Strategic</span>
+                        </div>
+                        <p class="small text-light-muted mb-0">Aligning content, brand visibility, SEO structure, and multi-channel demand capture.</p>
+                        <div class="skill-segment-bar" aria-label="Strategic Indicator">
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10. Business Development -->
+                <div class="col-sm-6 col-lg-6 col-xl-6 reveal">
+                    <div class="skill-card">
+                        <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                            <h3 class="h6 fw-bold text-white mb-0">Business Development</h3>
+                            <span class="skill-tag-pill">Strategic</span>
+                        </div>
+                        <p class="small text-light-muted mb-0">Opportunity identification, relationship building, and structured B2B pipeline growth.</p>
+                        <div class="skill-segment-bar" aria-label="Strategic Indicator">
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment active"></span>
+                            <span class="skill-segment"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. MY PORTFOLIO / PROJECTS SECTION
+         ===================================================================== -->
+    <section id="portfolio" class="section-padding">
+        <div class="container">
+            <div class="text-center mx-auto mb-4 reveal" style="max-width: 740px;">
+                <span class="section-eyebrow"><i class="bi bi-folder2-open"></i> Portfolio &amp; Demonstrations</span>
+                <h2 class="section-title">Selected Projects &amp; Campaign Frameworks</h2>
+                <p class="section-subtitle mx-auto">
+                    Explore structured demonstrations across lead generation, LinkedIn outreach, cold email, graphic design, and web development. Practice builds and concept workflows are clearly labeled to maintain full transparency.
+                </p>
+            </div>
+
+            <!-- Interactive Category Filter Buttons -->
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-5 reveal" id="portfolioFilters" role="group" aria-label="Filter projects by category">
+                <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+                <button type="button" class="filter-btn" data-filter="lead-gen">Lead Generation</button>
+                <button type="button" class="filter-btn" data-filter="linkedin">LinkedIn Outreach</button>
+                <button type="button" class="filter-btn" data-filter="email">Email Marketing</button>
+                <button type="button" class="filter-btn" data-filter="design">Graphic Design</button>
+                <button type="button" class="filter-btn" data-filter="web">Website Development</button>
+            </div>
+
+            <!-- =================================================================
+                 PROJECT CARDS GRID
+                 HOW TO ADD REAL PROJECTS LATER:
+                 1. Copy any <div class="col-md-6 col-lg-4 project-item" ...> block.
+                 2. Set data-category to: lead-gen | linkedin | email | design | web
+                 3. Update the badge text to "Client Work" or "Practice Demonstration".
+                 4. Replace the <img> src with your screenshot path and update modal data attributes.
+                 ================================================================= -->
+            <div class="row g-4" id="portfolioGrid">
+
+                <!-- Project 1: Lead Generation -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="lead-gen">
+                    <article class="project-card">
+                        <div class="project-thumb-wrap">
+                            <span class="project-type-badge"><i class="bi bi-beaker me-1"></i>Practice Demonstration</span>
+                            <img src="https://placehold.co/800x500/0B132B/10B981?text=MSSP+ICP+Lead+Database+Framework" 
+                                 alt="MSSP Decision-Maker Lead Generation Framework">
+                        </div>
+                        <div class="project-body">
+                            <div class="small text-emerald fw-bold text-uppercase mb-1">Lead Generation</div>
+                            <h3 class="h5 fw-bold mb-2">US &amp; UK MSSP Decision-Maker Prospecting Model</h3>
+                            <p class="small text-muted-custom mb-3 flex-grow-1">
+                                A structured B2B lead research workflow demonstrating how MSSP founders, vCISOs, and IT directors are segmented by company size, compliance focus, and region.
+                            </p>
+                            <div class="d-flex flex-wrap gap-1 mb-3">
+                                <span class="tech-chip">Sales Navigator</span>
+                                <span class="tech-chip">Data Enrichment</span>
+                                <span class="tech-chip">CRM CSV Schema</span>
+                            </div>
+                            <button type="button" class="btn btn-outline-navy btn-sm w-100 view-project-btn"
+                                    data-title="US & UK MSSP Decision-Maker Prospecting Model"
+                                    data-badge="Practice Demonstration"
+                                    data-category="Lead Generation"
+                                    data-image="https://placehold.co/800x500/0B132B/10B981?text=MSSP+ICP+Lead+Database+Framework"
+                                    data-description="This practice demonstration illustrates my step-by-step methodology for building clean, high-intent B2B prospect lists for Managed Security Service Providers. Accounts are filtered by headcount, service specialization (SOC, MDR, vCISO), and verified contact accuracy before outreach begins."
+                                    data-tools="LinkedIn Sales Navigator, Email Verification Tools, Google Sheets / CRM Formatting"
+                                    data-link="#contact">
+                                View Project Details
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Project 2: LinkedIn Outreach -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="linkedin">
+                    <article class="project-card">
+                        <div class="project-thumb-wrap">
+                            <span class="project-type-badge"><i class="bi bi-beaker me-1"></i>Practice Demonstration</span>
+                            <img src="https://placehold.co/800x500/111D3B/34D399?text=LinkedIn+Outbound+Sequence+Flow" 
+                                 alt="B2B LinkedIn Outreach Sequence Architecture">
+                        </div>
+                        <div class="project-body">
+                            <div class="small text-emerald fw-bold text-uppercase mb-1">LinkedIn Outreach</div>
+                            <h3 class="h5 fw-bold mb-2">Cybersecurity &amp; B2B LinkedIn Connection Sequence</h3>
+                            <p class="small text-muted-custom mb-3 flex-grow-1">
+                                A non-pushy, multi-touch LinkedIn outreach workflow combining profile optimization, relevant connection notes, and value-based follow-up messages.
+                            </p>
+                            <div class="d-flex flex-wrap gap-1 mb-3">
+                                <span class="tech-chip">LinkedIn Automation</span>
+                                <span class="tech-chip">Copywriting</span>
+                                <span class="tech-chip">Lead Tracking</span>
+                            </div>
+                            <button type="button" class="btn btn-outline-navy btn-sm w-100 view-project-btn"
+                                    data-title="Cybersecurity & B2B LinkedIn Connection Sequence"
+                                    data-badge="Practice Demonstration"
+                                    data-category="LinkedIn Outreach"
+                                    data-image="https://placehold.co/800x500/111D3B/34D399?text=LinkedIn+Outbound+Sequence+Flow"
+                                    data-description="Designed as a reusable outbound blueprint for B2B service firms. It maps out safe daily outreach limits, profile banner alignment, personalized connection requests, and conversational follow-ups tracked inside a CRM."
+                                    data-tools="LinkedIn, Outreach Automation Workflow, CRM Pipeline Board"
+                                    data-link="#contact">
+                                View Project Details
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Project 3: Email Marketing -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="email">
+                    <article class="project-card">
+                        <div class="project-thumb-wrap">
+                            <span class="project-type-badge"><i class="bi bi-beaker me-1"></i>Practice Demonstration</span>
+                            <img src="https://placehold.co/800x500/0B132B/10B981?text=B2B+Cold+Email+Campaign+Blueprint" 
+                                 alt="Cold Email Campaign Structure">
+                        </div>
+                        <div class="project-body">
+                            <div class="small text-emerald fw-bold text-uppercase mb-1">Email Marketing</div>
+                            <h3 class="h5 fw-bold mb-2">Plain-Text B2B Cold Email Outreach Architecture</h3>
+                            <p class="small text-muted-custom mb-3 flex-grow-1">
+                                A 4-step cold email sequence framework built around concise problem-focused messaging, low-friction CTAs, and clean prospect segmentation.
+                            </p>
+                            <div class="d-flex flex-wrap gap-1 mb-3">
+                                <span class="tech-chip">Cold Email Copy</span>
+                                <span class="tech-chip">A/B Subject Lines</span>
+                                <span class="tech-chip">Deliverability Setup</span>
+                            </div>
+                            <button type="button" class="btn btn-outline-navy btn-sm w-100 view-project-btn"
+                                    data-title="Plain-Text B2B Cold Email Outreach Architecture"
+                                    data-badge="Practice Demonstration"
+                                    data-category="Email Marketing"
+                                    data-image="https://placehold.co/800x500/0B132B/10B981?text=B2B+Cold+Email+Campaign+Blueprint"
+                                    data-description="A demonstration campaign showcasing how cold emails for technical B2B firms avoid fluff and spam triggers—focusing instead on clear relevance, brief reading time, and respectful follow-up cadence."
+                                    data-tools="Cold Email Sending Platform, SPF/DKIM/DMARC Checklist, Copywriting Framework"
+                                    data-link="#contact">
+                                View Project Details
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Project 4: Graphic Design -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="design">
+                    <article class="project-card">
+                        <div class="project-thumb-wrap">
+                            <span class="project-type-badge"><i class="bi bi-beaker me-1"></i>Practice Demonstration</span>
+                            <img src="https://placehold.co/800x500/111D3B/34D399?text=Cybersecurity+Brand+%26+LinkedIn+Kit" 
+                                 alt="Cybersecurity Brand Identity Concept">
+                        </div>
+                        <div class="project-body">
+                            <div class="small text-emerald fw-bold text-uppercase mb-1">Graphic Design</div>
+                            <h3 class="h5 fw-bold mb-2">MSSP Executive LinkedIn Banner &amp; Brand Visual Kit</h3>
+                            <p class="small text-muted-custom mb-3 flex-grow-1">
+                                A cohesive visual branding concept featuring LinkedIn profile cover banners, social insight carousels, and clean typography systems for B2B founders.
+                            </p>
+                            <div class="d-flex flex-wrap gap-1 mb-3">
+                                <span class="tech-chip">Brand Identity</span>
+                                <span class="tech-chip">LinkedIn Banners</span>
+                                <span class="tech-chip">UI Visuals</span>
+                            </div>
+                            <button type="button" class="btn btn-outline-navy btn-sm w-100 view-project-btn"
+                                    data-title="MSSP Executive LinkedIn Banner & Brand Visual Kit"
+                                    data-badge="Practice Demonstration"
+                                    data-category="Graphic Design"
+                                    data-image="https://placehold.co/800x500/111D3B/34D399?text=Cybersecurity+Brand+%26+LinkedIn+Kit"
+                                    data-description="When outbound prospects click through to a founder's LinkedIn profile, visual trust matters. This design concept demonstrates clean dark-navy and emerald visual systems tailored for cybersecurity and B2B consultants."
+                                    data-tools="Figma, Canva Pro, Typography & Color System Design"
+                                    data-link="#contact">
+                                View Project Details
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Project 5: Website Development -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="web">
+                    <article class="project-card">
+                        <div class="project-thumb-wrap">
+                            <span class="project-type-badge"><i class="bi bi-beaker me-1"></i>Practice Demonstration</span>
+                            <img src="https://placehold.co/800x500/0B132B/10B981?text=MSSP+Landing+Page+Web+Build" 
+                                 alt="B2B Service Firm Responsive Website">
+                        </div>
+                        <div class="project-body">
+                            <div class="small text-emerald fw-bold text-uppercase mb-1">Website Development</div>
+                            <h3 class="h5 fw-bold mb-2">Managed Security Firm Landing Page Concept</h3>
+                            <p class="small text-muted-custom mb-3 flex-grow-1">
+                                A responsive, fast-loading B2B service website built with HTML5, CSS3, Bootstrap 5, and JavaScript to convert outbound traffic into consultation requests.
+                            </p>
+                            <div class="d-flex flex-wrap gap-1 mb-3">
+                                <span class="tech-chip">HTML5 &amp; CSS3</span>
+                                <span class="tech-chip">Bootstrap 5</span>
+                                <span class="tech-chip">JavaScript</span>
+                            </div>
+                            <button type="button" class="btn btn-outline-navy btn-sm w-100 view-project-btn"
+                                    data-title="Managed Security Firm Landing Page Concept"
+                                    data-badge="Practice Demonstration"
+                                    data-category="Website Development"
+                                    data-image="https://placehold.co/800x500/0B132B/10B981?text=MSSP+Landing+Page+Web+Build"
+                                    data-description="A modern front-end web build focused on clear service hierarchy, mobile responsiveness, SEO-friendly semantic markup, and friction-free lead capture forms."
+                                    data-tools="HTML5, CSS3, JavaScript (ES6+), Bootstrap 5"
+                                    data-link="#contact">
+                                View Project Details
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Project 6: Editable Slot for Upcoming Client Work -->
+                <div class="col-md-6 col-lg-4 project-item reveal" data-category="web">
+                    <article class="project-card" style="border-style: dashed;">
+                        <div class="project-thumb-wrap">
+                            <span class="project-type-badge"><i class="bi bi-plus-circle me-1"></i>Client Case Study Slot</span>
+                            <img src="https://placehold.co/800x500/111D3B/94A3B8?text=Future+Client+Project+Showcase" 
+                                 alt="Future Client Project Slot">
+                        </div>
+                        <div class="project-body">
+                            <div class="small text-emerald fw-bold text-uppercase mb-1">Client Showcase Ready</div>
+                            <h3 class="h5 fw-bold mb-2">Your B2B Outbound or Web Project</h3>
+                            <p class="small text-muted-custom mb-3 flex-grow-1">
+                                Reserved slot for upcoming client engagements. Every project is documented with transparent deliverables, tools used, and clear business outcomes.
+                            </p>
+                            <div class="d-flex flex-wrap gap-1 mb-3">
+                                <span class="tech-chip">Outbound</span>
+                                <span class="tech-chip">CRM</span>
+                                <span class="tech-chip">Web Build</span>
+                            </div>
+                            <a href="#contact" class="btn btn-emerald btn-sm w-100">
+                                Start a Project Together
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         7. WHY WORK WITH ME SECTION
+         ===================================================================== -->
+    <section id="why-me" class="section-padding bg-soft-slate">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 reveal" style="max-width: 700px;">
+                <span class="section-eyebrow"><i class="bi bi-award"></i> Why Work With Me</span>
+                <h2 class="section-title">Built on Reliability, Clarity &amp; Business Focus</h2>
+                <p class="section-subtitle mx-auto">
+                    Working with international B2B founders requires more than technical tools—it requires consistent communication, accountability, and respect for your brand reputation.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="value-card">
+                        <div class="pillar-icon"><i class="bi bi-graph-up-arrow"></i></div>
+                        <h3 class="h5 fw-bold mb-2">Business-Focused Approach</h3>
+                        <p class="small text-muted-custom mb-0">
+                            Every campaign, CRM workflow, and web page is designed around real business outcomes—starting conversations and supporting pipeline growth.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="value-card">
+                        <div class="pillar-icon"><i class="bi bi-search"></i></div>
+                        <h3 class="h5 fw-bold mb-2">Meticulous Attention to Detail</h3>
+                        <p class="small text-muted-custom mb-0">
+                            From verifying prospect contact data to testing responsive layouts across screen sizes, small details are handled carefully before launch.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="value-card">
+                        <div class="pillar-icon"><i class="bi bi-chat-square-text"></i></div>
+                        <h3 class="h5 fw-bold mb-2">Clear Communication</h3>
+                        <p class="small text-muted-custom mb-0">
+                            Prompt updates, honest expectations, and structured summaries so you always know what is being executed and what comes next.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="value-card">
+                        <div class="pillar-icon"><i class="bi bi-arrow-repeat"></i></div>
+                        <h3 class="h5 fw-bold mb-2">Consistent Follow-Up</h3>
+                        <p class="small text-muted-custom mb-0">
+                            B2B deals rarely close on the first touch. I bring disciplined follow-up systems to ensure prospects and tasks stay on track.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="value-card">
+                        <div class="pillar-icon"><i class="bi bi-lightbulb"></i></div>
+                        <h3 class="h5 fw-bold mb-2">Creative Problem-Solving</h3>
+                        <p class="small text-muted-custom mb-0">
+                            Combining outbound messaging with graphic design and web development allows me to solve positioning bottlenecks holistically.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="value-card">
+                        <div class="pillar-icon"><i class="bi bi-shield-check"></i></div>
+                        <h3 class="h5 fw-bold mb-2">Cybersecurity &amp; B2B Focus</h3>
+                        <p class="small text-muted-custom mb-0">
+                            Genuine interest in MSSPs, MSPs, and B2B technology markets—paired with continuous learning to refine workflows and technical skills.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         8. MY WORK PROCESS SECTION (5-Step Execution Framework)
+         ===================================================================== -->
+    <section id="process" class="section-padding bg-navy-dark">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 reveal" style="max-width: 700px;">
+                <span class="section-eyebrow"><i class="bi bi-signpost-split"></i> My Work Process</span>
+                <h2 class="section-title">A Structured 5-Step Execution Workflow</h2>
+                <p class="section-subtitle mx-auto">
+                    Whether building an outbound lead generation system or developing a brand website, every project follows a clear, repeatable methodology.
+                </p>
+            </div>
+
+            <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-5">
+                <!-- Step 1 -->
+                <div class="col reveal">
+                    <div class="process-step-card">
+                        <span class="step-number">01</span>
+                        <h3 class="h5 fw-bold text-white mb-2">Discovery &amp; Research</h3>
+                        <p class="small text-light-muted mb-0">
+                            Understand your offer, target audience (MSSP/B2B ICP), positioning goals, and current digital bottlenecks.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="col reveal">
+                    <div class="process-step-card">
+                        <span class="step-number">02</span>
+                        <h3 class="h5 fw-bold text-white mb-2">Strategy &amp; Planning</h3>
+                        <p class="small text-light-muted mb-0">
+                            Define prospect segments, outreach messaging angles, CRM stages, or website wireframe &amp; content structure.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="col reveal">
+                    <div class="process-step-card">
+                        <span class="step-number">03</span>
+                        <h3 class="h5 fw-bold text-white mb-2">Implementation</h3>
+                        <p class="small text-light-muted mb-0">
+                            Build verified lead lists, launch LinkedIn &amp; cold email workflows, organize CRM pipelines, or code responsive web pages.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="col reveal">
+                    <div class="process-step-card">
+                        <span class="step-number">04</span>
+                        <h3 class="h5 fw-bold text-white mb-2">Monitoring &amp; Optimization</h3>
+                        <p class="small text-light-muted mb-0">
+                            Track reply quality, inbox health, follow-up consistency, and user experience—refining messaging and layouts based on feedback.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="col reveal">
+                    <div class="process-step-card">
+                        <span class="step-number">05</span>
+                        <h3 class="h5 fw-bold text-white mb-2">Reporting &amp; Improvement</h3>
+                        <p class="small text-light-muted mb-0">
+                            Deliver transparent progress summaries, highlight opportunities, and plan the next iteration for sustainable growth.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         9. TESTIMONIALS SECTION (Authentic Editable Placeholders — No Fake Quotes)
+         ===================================================================== -->
+    <section id="testimonials" class="section-padding">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 reveal" style="max-width: 700px;">
+                <span class="section-eyebrow"><i class="bi bi-chat-quote"></i> Client Feedback</span>
+                <h2 class="section-title">Transparent Partnerships &amp; Client Reviews</h2>
+                <p class="section-subtitle mx-auto">
+                    Integrity matters in B2B. Rather than displaying fabricated quotes, this section is reserved for verified feedback from clients and collaborators.
+                </p>
+            </div>
+
+            <!-- =================================================================
+                 EDITABLE TESTIMONIAL SLOTS:
+                 Replace these placeholder cards with real client quotes as you collect them.
+                 ================================================================= -->
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="testimonial-placeholder-card d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="badge bg-light text-dark border">Verified Review Slot #01</span>
+                                <i class="bi bi-quote fs-3 text-emerald"></i>
+                            </div>
+                            <p class="text-muted-custom fst-italic mb-4">
+                                "[Editable Client Testimonial Placeholder — Space reserved for feedback from an MSSP or B2B partner regarding LinkedIn outreach, cold email execution, or CRM organization.]"
+                            </p>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top">
+                            <div class="rounded-circle bg-navy-dark text-emerald fw-bold d-flex align-items-center justify-content-center" style="width: 44px; height: 44px;">
+                                C1
+                            </div>
+                            <div>
+                                <div class="fw-bold small">Client Name / Role</div>
+                                <div class="small text-muted-custom">Company Name &bull; Region</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 reveal">
+                    <div class="testimonial-placeholder-card d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <span class="badge bg-light text-dark border">Verified Review Slot #02</span>
+                                <i class="bi bi-quote fs-3 text-emerald"></i>
+                            </div>
+                            <p class="text-muted-custom fst-italic mb-4">
+                                "[Editable Client Testimonial Placeholder — Space reserved for feedback regarding responsive website development, brand visuals, and communication reliability.]"
+                            </p>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top">
+                            <div class="rounded-circle bg-navy-dark text-emerald fw-bold d-flex align-items-center justify-content-center" style="width: 44px; height: 44px;">
+                                C2
+                            </div>
+                            <div>
+                                <div class="fw-bold small">Client Name / Role</div>
+                                <div class="small text-muted-custom">B2B Service Firm &bull; Region</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-12 col-lg-4 reveal">
+                    <div class="p-4 p-md-5 rounded-4 bg-navy-dark text-white h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <span class="badge bg-success bg-opacity-25 text-emerald border border-success border-opacity-25 mb-3">
+                                New Partnerships Open
+                            </span>
+                            <h3 class="h4 fw-bold mb-3">Ready to Build Your Outbound or Web Presence?</h3>
+                            <p class="small text-light-muted mb-4">
+                                Let’s discuss your current growth goals and how structured outreach, CRM discipline, or a modern website can support your next stage.
+                            </p>
+                        </div>
+                        <a href="#contact" class="btn btn-emerald w-100">
+                            Let's Work Together <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         10. CONTACT ME SECTION
+         ===================================================================== -->
+    <section id="contact" class="section-padding bg-soft-slate">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+                <!-- Left Column: Direct Contact Channels -->
+                <div class="col-lg-5 reveal">
+                    <span class="section-eyebrow"><i class="bi bi-envelope-check"></i> Contact Me</span>
+                    <h2 class="section-title">Let's Work Together</h2>
+                    <p class="text-muted-custom mb-4">
+                        Whether you are an MSSP owner looking to build consistent outbound conversations, or a B2B founder needing a clean, credible website, reach out directly through the form or any channel below.
+                    </p>
+
+                    <div class="d-flex flex-column gap-3 mb-4">
+                        <!-- EDITABLE EMAIL PLACEHOLDER -->
+                        <a href="mailto:temidigitals100@gmail.com" class="contact-channel-card">
+                            <div class="channel-icon"><i class="bi bi-envelope-fill"></i></div>
+                            <div>
+                                <div class="small text-muted-custom fw-medium">Direct Email</div>
+                                <div class="fw-bold">temidigitals100@gmail.com</div>
+                            </div>
+                        </a>
+
+                        <!-- EDITABLE LINKEDIN PLACEHOLDER -->
+                        <a href="https://www.linkedin.com/in/temidayo-taoreed-59681a448/" target="_blank" rel="noopener noreferrer" class="contact-channel-card">
+                            <div class="channel-icon"><i class="bi bi-linkedin"></i></div>
+                            <div>
+                                <div class="small text-muted-custom fw-medium">LinkedIn Profile</div>
+                                <div class="fw-bold">linkedin.com/in/temidayo-taoreed</div>
+                            </div>
+                        </a>
+
+                        <!-- EDITABLE WHATSAPP LINK (Replace 2348000000000 with your international WhatsApp number without '+' or spaces) -->
+                        <a id="whatsappDirectBtn"
+                           href="https://wa.me/2348123614525?text=Hello%20Temidayo%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20working%20together."
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="contact-channel-card">
+                            <div class="channel-icon" style="background-color: #064E3B; color: #34D399;">
+                                <i class="bi bi-whatsapp"></i>
+                            </div>
+                            <div>
+                                <div class="small text-muted-custom fw-medium">WhatsApp Quick Chat</div>
+                                <div class="fw-bold">Message on WhatsApp <i class="bi bi-box-arrow-up-right small ms-1 text-emerald"></i></div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="p-3 rounded-3 bg-white border small text-muted-custom">
+                        <i class="bi bi-clock text-emerald me-2"></i>
+                        <strong>Response Time:</strong> Typically responds within 1 business day across US, UK, and international time zones.
+                    </div>
+                </div>
+
+                <!-- Right Column: Validated Contact Form -->
+                <div class="col-lg-7 reveal">
+                    <div class="contact-form-box">
+                        <h3 class="h4 fw-bold mb-1">Send a Project Inquiry</h3>
+                        <p class="small text-muted-custom mb-4">Fill out the details below and I will get back to you promptly.</p>
+
+                        <!-- Feedback Alert Box (Replaces browser alert()) -->
+                        <div id="formFeedback" class="alert d-none mb-4" role="alert"></div>
+
+                        <form id="contactForm" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="senderName" class="form-label fw-semibold small">Full Name <span class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="senderName" name="name" placeholder="e.g. Alex Morgan" required>
+                                    <div class="invalid-feedback">Please enter your full name.</div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="senderEmail" class="form-label fw-semibold small">Work Email <span class="text-danger">*</span></label>
+                                    <input type="email" class="form-control" id="senderEmail" name="email" placeholder="e.g. alex@company.com" required>
+                                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="inquirySubject" class="form-label fw-semibold small">Service / Subject <span class="text-danger">*</span></label>
+                                    <select class="form-select" id="inquirySubject" name="subject" required>
+                                        <option value="" selected disabled>Select a service or inquiry topic...</option>
+                                        <option value="LinkedIn Outreach & Automation">LinkedIn Outreach &amp; Automation</option>
+                                        <option value="B2B Lead Generation">B2B Lead Generation</option>
+                                        <option value="Cold Email Marketing">Cold Email Marketing</option>
+                                        <option value="CRM Management & Follow-Up">CRM Management &amp; Follow-Up</option>
+                                        <option value="Graphic Design & Branding">Graphic Design &amp; Branding</option>
+                                        <option value="Website Design & Development">Website Design &amp; Development</option>
+                                        <option value="Full Outbound + Web Package">Full Outbound + Web Package</option>
+                                        <option value="General Business Inquiry">General Business Inquiry</option>
+                                    </select>
+                                    <div class="invalid-feedback">Please select a subject or service.</div>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="inquiryMessage" class="form-label fw-semibold small">Project Details / Message <span class="text-danger">*</span></label>
+                                    <textarea class="form-control" id="inquiryMessage" name="message" rows="5" placeholder="Tell me briefly about your company, target audience, and what you would like to achieve..." required minlength="15"></textarea>
+                                    <div class="invalid-feedback">Please enter a brief message (at least 15 characters).</div>
+                                </div>
+
+                                <div class="col-12 pt-2 d-flex flex-column flex-sm-row gap-3">
+                                    <button type="submit" class="btn btn-emerald flex-grow-1 py-3">
+                                        <i class="bi bi-send-check-fill me-2"></i>Send Inquiry
+                                    </button>
+                                    <button type="button" id="sendViaWhatsAppBtn" class="btn btn-outline-navy py-3 px-4">
+                                        <i class="bi bi-whatsapp text-success me-1"></i> Send via WhatsApp
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         11. FOOTER
+         ===================================================================== -->
+    <footer class="footer-section pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+                <div class="col-lg-5">
+                    <a class="d-inline-flex align-items-center fw-bold text-white text-decoration-none fs-4 mb-2" href="#home">
+                        <img src="Nexus Logo.jpeg" alt="Nexus Logo" class="navbar-logo me-2">
+                        <span>Nexus Studio<span class="text-emerald">.</span></span>
+                    </a>
+                    <p class="small mb-3" style="max-width: 420px;">
+                        Outbound for MSSP Owners and B2B Service Firms | LinkedIn Automation + Cold Email + CRM Management | Graphic Design | Website Development.
+                    </p>
+                    <div class="d-flex gap-2">
+                        <a href="https://www.linkedin.com/in/temidayo-taoreed-59681a448/" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <a href="https://wa.me/2348123614525" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="WhatsApp">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                        <a href="mailto:temidigitals100@gmail.com" class="social-circle" aria-label="Email">
+                            <i class="bi bi-envelope-fill"></i>
+                        </a>
+                        <a href="https://github.com/Temidayol" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="GitHub">
+                            <i class="bi bi-github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3 offset-lg-1">
+                    <h4 class="h6 fw-bold text-white mb-3">Navigation</h4>
+                    <ul class="list-unstyled small d-flex flex-column gap-2">
+                        <li><a href="#home" class="footer-link">Home</a></li>
+                        <li><a href="#about" class="footer-link">About Me</a></li>
+                        <li><a href="#services" class="footer-link">Services</a></li>
+                        <li><a href="#skills" class="footer-link">Skills</a></li>
+                        <li><a href="#portfolio" class="footer-link">Projects</a></li>
+                        <li><a href="#contact" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <h4 class="h6 fw-bold text-white mb-3">Core Services</h4>
+                    <ul class="list-unstyled small d-flex flex-column gap-2">
+                        <li><a href="#services" class="footer-link">LinkedIn Automation</a></li>
+                        <li><a href="#services" class="footer-link">B2B Lead Generation</a></li>
+                        <li><a href="#services" class="footer-link">Cold Email Marketing</a></li>
+                        <li><a href="#services" class="footer-link">CRM Management</a></li>
+                        <li><a href="#services" class="footer-link">Graphic Design</a></li>
+                        <li><a href="#services" class="footer-link">Website Development</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-4 small gap-2">
+                <div>&copy; <span id="currentYear"></span> Nexora Digital. All rights reserved.</div>
+                <div>Designed &amp; Built with Precision for B2B Growth.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         PROJECT DETAILS MODAL (Interactive Preview for Portfolio Items)
+         ===================================================================== -->
+    <div class="modal fade" id="projectDetailModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4 overflow-hidden">
+                <div class="modal-header bg-navy-dark text-white border-0">
+                    <div>
+                        <span id="projectModalBadge" class="badge bg-success bg-opacity-25 text-emerald border border-success border-opacity-25 mb-1"></span>
+                        <h5 class="modal-title fw-bold" id="projectModalTitle">Project Title</h5>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <img id="projectModalImage" src="" alt="Project Preview" class="img-fluid rounded-3 mb-4 w-100" style="max-height: 340px; object-fit: cover;">
+                    <div class="mb-3">
+                        <span class="small text-uppercase fw-bold text-emerald" id="projectModalCategory">Category</span>
+                        <p id="projectModalDescription" class="text-muted-custom mt-2 mb-0"></p>
+                    </div>
+                    <div class="p-3 rounded-3 bg-soft-slate border">
+                        <div class="small fw-bold text-dark mb-1">Tools, Stack &amp; Methodology:</div>
+                        <div id="projectModalTools" class="small text-muted-custom"></div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0 bg-soft-slate">
+                    <button type="button" class="btn btn-outline-navy btn-sm" data-bs-dismiss="modal">Close</button>
+                    <a id="projectModalCta" href="#contact" class="btn btn-emerald btn-sm" data-bs-dismiss="modal">
+                        Request Similar Solution <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <!-- =====================================================================
+         CUSTOM JAVASCRIPT (Organized like an external script.js)
+         ===================================================================== -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            /* -----------------------------------------------------------------
+               0. CONFIGURATION (Edit your WhatsApp & Email details in one place)
+               ----------------------------------------------------------------- */
+            const CONFIG = {
+                whatsappNumber: '2348123614525', // Replace with your international WhatsApp digits (no '+' or spaces)
+                recipientEmail: 'temidigitals100@gmail.com'
+            };
+
+            /* -----------------------------------------------------------------
+               1. DYNAMIC COPYRIGHT YEAR
+               ----------------------------------------------------------------- */
+            const yearEl = document.getElementById('currentYear');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+
+            /* -----------------------------------------------------------------
+               2. NAVBAR SCROLL EFFECT & AUTO-CLOSE MOBILE MENU ON LINK CLICK
+               ----------------------------------------------------------------- */
+            const navbar = document.getElementById('mainNavbar');
+            const navCollapse = document.getElementById('navbarContent');
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 40) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (navCollapse && navCollapse.classList.contains('show')) {
+                        const bsCollapse = bootstrap.Collapse.getInstance(navCollapse) || new bootstrap.Collapse(navCollapse);
+                        bsCollapse.hide();
+                    }
+                });
+            });
+
+            /* -----------------------------------------------------------------
+               3. INTERACTIVE PORTFOLIO FILTERING
+               ----------------------------------------------------------------- */
+            const filterButtons = document.querySelectorAll('#portfolioFilters .filter-btn');
+            const projectItems = document.querySelectorAll('.project-item');
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button state
+                    filterButtons.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    const selectedFilter = btn.getAttribute('data-filter');
+
+                    projectItems.forEach(item => {
+                        const itemCategory = item.getAttribute('data-category');
+                        if (selectedFilter === 'all' || itemCategory === selectedFilter) {
+                            item.classList.remove('d-none');
+                            // Trigger subtle fade-in
+                            item.style.opacity = '0';
+                            requestAnimationFrame(() => {
+                                item.style.transition = 'opacity 0.35s ease';
+                                item.style.opacity = '1';
+                            });
+                        } else {
+                            item.classList.add('d-none');
+                        }
+                    });
+                });
+            });
+
+            /* -----------------------------------------------------------------
+               4. PROJECT DETAILS MODAL POPULATOR
+               ----------------------------------------------------------------- */
+            const projectModalEl = document.getElementById('projectDetailModal');
+            if (projectModalEl) {
+                const projectModal = new bootstrap.Modal(projectModalEl);
+                const viewBtns = document.querySelectorAll('.view-project-btn');
+
+                viewBtns.forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        document.getElementById('projectModalTitle').textContent = btn.dataset.title || '';
+                        document.getElementById('projectModalBadge').textContent = btn.dataset.badge || '';
+                        document.getElementById('projectModalCategory').textContent = btn.dataset.category || '';
+                        document.getElementById('projectModalDescription').textContent = btn.dataset.description || '';
+                        document.getElementById('projectModalTools').textContent = btn.dataset.tools || '';
+                        document.getElementById('projectModalImage').src = btn.dataset.image || '';
+                        projectModal.show();
+                    });
+                });
+            }
+
+            /* -----------------------------------------------------------------
+               5. "INQUIRE ABOUT SERVICE" BUTTONS -> PRE-SELECT SUBJECT & SCROLL
+               ----------------------------------------------------------------- */
+            const inquireButtons = document.querySelectorAll('.service-inquire-btn');
+            const subjectSelect = document.getElementById('inquirySubject');
+            const contactSection = document.getElementById('contact');
+
+            inquireButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const serviceName = btn.getAttribute('data-service');
+                    if (subjectSelect && serviceName) {
+                        subjectSelect.value = serviceName;
+                    }
+                    if (contactSection) {
+                        contactSection.scrollIntoView({ behavior: 'smooth' });
+                        setTimeout(() => {
+                            document.getElementById('senderName')?.focus();
+                        }, 600);
+                    }
+                });
+            });
+
+            /* -----------------------------------------------------------------
+               6. CONTACT FORM VALIDATION & SUBMISSION HANDLER
+               ----------------------------------------------------------------- */
+            const contactForm = document.getElementById('contactForm');
+            const formFeedback = document.getElementById('formFeedback');
+            const sendViaWhatsAppBtn = document.getElementById('sendViaWhatsAppBtn');
+
+            function showFeedback(type, message) {
+                formFeedback.className = `alert alert-${type} mb-4`;
+                formFeedback.innerHTML = message;
+                formFeedback.classList.remove('d-none');
+            }
+
+            if (contactForm) {
+                contactForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+
+                    if (!contactForm.checkValidity()) {
+                        contactForm.classList.add('was-validated');
+                        showFeedback('danger', '<i class="bi bi-exclamation-triangle-fill me-2"></i>Please complete all required fields correctly before sending.');
+                        return;
+                    }
+
+                    const name = document.getElementById('senderName').value.trim();
+                    const email = document.getElementById('senderEmail').value.trim();
+                    const subject = document.getElementById('inquirySubject').value;
+                    const message = document.getElementById('inquiryMessage').value.trim();
+
+                    // Build a clean mailto fallback link so static hosting works immediately without a backend
+                    const mailtoSubject = encodeURIComponent(`[Portfolio Inquiry] ${subject} — from ${name}`);
+                    const mailtoBody = encodeURIComponent(
+                        `Name: ${name}\nEmail: ${email}\nService/Topic: ${subject}\n\nMessage:\n${message}`
+                    );
+                    const mailtoHref = `mailto:${CONFIG.recipientEmail}?subject=${mailtoSubject}&body=${mailtoBody}`;
+
+                    showFeedback(
+                        'success',
+                        `<div class="fw-bold mb-1"><i class="bi bi-check-circle-fill me-2"></i>Thank you, ${name}! Your inquiry is ready.</div>
+                         <div class="small">Your details have been validated. <a href="${mailtoHref}" class="fw-bold text-decoration-underline">Click here to open in your email client</a> or use the WhatsApp button for an instant message.</div>`
+                    );
+
+                    // Attempt to open default mail client smoothly
+                    window.location.href = mailtoHref;
+
+                    contactForm.classList.remove('was-validated');
+                    contactForm.reset();
+                });
+            }
+
+            // Send Form Details Directly via WhatsApp
+            if (sendViaWhatsAppBtn) {
+                sendViaWhatsAppBtn.addEventListener('click', () => {
+                    const name = document.getElementById('senderName').value.trim() || 'Prospective Client';
+                    const subject = document.getElementById('inquirySubject').value || 'B2B Outbound / Website Inquiry';
+                    const message = document.getElementById('inquiryMessage').value.trim() || 'Hello Temidayo, I would like to discuss working together.';
+
+                    const whatsappText = encodeURIComponent(
+                        `Hello Temidayo, my name is ${name}.\nTopic: ${subject}\n\n${message}`
+                    );
+                    const waUrl = `https://wa.me/${CONFIG.whatsappNumber}?text=${whatsappText}`;
+                    window.open(waUrl, '_blank', 'noopener,noreferrer');
+                });
+            }
+
+            /* -----------------------------------------------------------------
+               7. SUBTLE SCROLL REVEAL ANIMATIONS (IntersectionObserver)
+               ----------------------------------------------------------------- */
+            const revealElements = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries, obs) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            obs.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.12 });
+
+                revealElements.forEach(el => observer.observe(el));
+            } else {
+                revealElements.forEach(el => el.classList.add('visible'));
+            }
+        });
+    </script>
+</body>
+</html>
